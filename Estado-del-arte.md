@@ -17,4 +17,6 @@ Lo verdaderamente novedoso es el uso de una malla base aproximada y suave genera
 * Actualización de flujo de escena restringida: para mejorar la precisión de los mapas de profundidad, se aplican restricciones a la forma que se actualiza la información de movimiento en la escena.
 ![Captura de pantalla 2023-10-19 092226](https://github.com/RoboticsURJC/tfg-ciglesias/assets/60138852/17171bca-c384-4f3a-9d4d-10fd8f2e299e)
 
+Este artículo es realmente interesante por el hecho de que se puede reconstruir entornos interiores mediante hardware convencional y barato, pues solo se precisa de una cámara.
+
 
