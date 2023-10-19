@@ -2,7 +2,7 @@ Cuando los humanos vemos cualquier tipo de objeto, inmediatamente sabemos cuál 
 
 Es más, ¿en algún momento te paras a pensar en la geometría del objeto para su correcto agarre? Desde luego que no. Por no hablar de las físicas del mismo, pues nadie dedica ni un instante a la deliberación sobre dónde se encuentra el centro de masas del cuerpo. Instintivamente, agarramos el objeto de la forma más cómoda posible y punto.
 
-Nuestra asombrosa habilidad para manipular los objetos de la forma más apropiada posible recae en los cientos de miles de años de evolución que han dado lugar a la especie que somos hoy en día. El proceso evolutivo ha modelado nuestro cerebro de tal forma que poseemos habilidades extraordinarias que son de extrema complejidad a la hora de trasladar a nuestras creaciones, véanse los robots.
+Nuestra asombrosa habilidad para manipular los objetos de la forma más apropiada recae en los cientos de miles de años de evolución que han dado lugar a la especie que somos hoy en día. El proceso evolutivo ha modelado nuestro cerebro de tal forma que poseemos habilidades extraordinarias que son de extrema complejidad a la hora de trasladar a nuestras creaciones, véanse los robots.
 
 Hoy en día, se emplean brazos robóticos en numerosas aplicaciones industriales. Imaginemos una cinta transportadora sobre la que llegan distintas piezas en caótico, cada una con una geometría particular. Para que un brazo sea capaz de manipular dichas piezas, primero ha de localizar el objeto en cuestión mediante una cámara. Posteriormente, el brazo debe conocer los puntos de agarre del objeto para poder sujetarlo con la herramienta, ya sea una pinza, una ventosa... Básicamente hay que "enseñarle" a manipular el ítem.
 
