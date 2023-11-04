@@ -32,6 +32,7 @@ A continuación se evaluarán los métodos clásicos y modernos en lo referente 
 ### Síntesis de agarre basada en datos
 [TODO] Métodos modernos
 
+## Live Dense Reconstruction with a Single Moving Camera
 
 El segundo [artículo](https://www.doc.ic.ac.uk/~ajd/Publications/newcombe_davison_cvpr2010.pdf) que analizaremos tendrá como autor a Richard A. Newcombe y Andrew J. Davison. En él se habla de un método que permite la reconstrucción rápida y detallada en tiempo real de una escena haciendo uso de una cámara. 
 
