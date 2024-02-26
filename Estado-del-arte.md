@@ -48,6 +48,9 @@ Este artículo es realmente interesante por el hecho de que se puede reconstruir
 ## Wonder3D: Single Image to 3D using Cross-Domain Diffusion
 
 Este [artículo](https://arxiv.org/pdf/2310.15008.pdf) resulta muy interesante. Mediante la técnica del cross-domain diffusion permite crear objetos en 3D a partir de una única imagen. Increíble la verdad.
+![fig_teaser](https://github.com/RoboticsURJC/tfg-ciglesias/assets/60138852/b17024c0-8dbd-42f0-a080-9f653f915008)
+
+
 Nos dirigimos a su [repositorio](https://github.com/xxlong0/Wonder3D) en Github y nos disponemos a reproducir el experimento.
 Lo primero que hacemos es instalar desde cero Ubuntu 20.04.6. Esta tarea parecía sencilla en un principio, pero no conseguí instalarlo en el disco duro que tenía pensado dedicarle. Por increíble que parezca, esto es lo que llegué a conseguir: Ubuntu 20.04.6 sin interfaz gráfica, únicamente una terminal de comandos. 
 ![20240224_150045](https://github.com/RoboticsURJC/tfg-ciglesias/assets/60138852/444db049-ab96-4ee9-8e6b-ce6b0cff6266)
