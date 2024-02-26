@@ -65,8 +65,11 @@ Francamente el mundo de la informática en ocasiones es un misterio. ¿Cómo es 
 Logré instalarlo. A día de hoy aún siguen las mencionadas comprobaciones de disco, clean, blocks... en la pantalla negra; sin embargo, inicia perfectamente. Una vez tenemos Ubuntu, el siguiente paso es seguir el Github del paper para poder poner en marcha el citado paper. Estos cuatro comandos:
 
 conda create -n wonder3d
+
 conda activate wonder3d
+
 pip install -r requirements.txt
+
 pip install git+https://github.com/NVlabs/tiny-cuda-nn/#subdirectory=bindings/torch
 
 Los dos primeros para crear el entorno fueron como la seda. La historia está en los siguientes dos.
