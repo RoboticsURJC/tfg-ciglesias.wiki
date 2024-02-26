@@ -45,6 +45,38 @@ Lo verdaderamente novedoso es el uso de una malla base aproximada y suave genera
 
 Este artículo es realmente interesante por el hecho de que se puede reconstruir entornos interiores mediante hardware convencional y barato, pues solo se precisa de una cámara.
 
+## Wonder3D: Single Image to 3D using Cross-Domain Diffusion
+
+Este [artículo](https://arxiv.org/pdf/2310.15008.pdf) resulta muy interesante. Mediante la técnica del cross-domain diffusion permite crear objetos en 3D a partir de una única imagen. Increíble la verdad.
+Nos dirigimos a su [repositorio](https://github.com/xxlong0/Wonder3D) en Github y nos disponemos a reproducir el experimento.
+Lo primero que hacemos es instalar desde cero Ubuntu 20.04.6. Esta tarea parecía sencilla en un principio, pero no conseguí instalarlo en el disco duro que tenía pensado dedicarle. Por increíble que parezca, esto es lo que llegué a conseguir: Ubuntu 20.04.6 sin interfaz gráfica, únicamente una terminal de comandos. 
+![20240224_150045](https://github.com/RoboticsURJC/tfg-ciglesias/assets/60138852/444db049-ab96-4ee9-8e6b-ce6b0cff6266)
+
+![20240224_150059](https://github.com/RoboticsURJC/tfg-ciglesias/assets/60138852/28994a48-0d82-4464-85e9-f3fc838450b5)
+
+
+Llegué a comprar otro USB para grabar la imagen por si el caso fuera que estuviera dañado el que utilicé, pero ni de esta forma logré más que esto. Busqué en foros y la mejor solución que encontré fue (sorpresa) reinstalar el sistema operativo; y así hice, con resultados no mucho más prometedores. Una vez reinstalado se me bloqueaba al iniciar Ubuntu en una pantalla negra en la que hacía lo que a mi parecer era una comprobación del disco. A [este](https://askubuntu.com/questions/1481394/ubuntu-22-04-freezes-on-boot-after-installation) pobre desafortunado le ocurrió lo mismo, y las soluciones ofrecidas no me funcionaron.
+
+Francamente el mundo de la informática en ocasiones es un misterio. ¿Cómo es posible que después de formatear el disco y reinstalarlo ocurra esto? Un motivo que se me ocurrió por el que pasaba es que el disco duro estuviera dañado, pero decidí no perder más tiempo con ello e intenté probar suerte instalando Ubuntu 22.04.4. No es la versión de Ubuntu con la que se llevó a cabo el paper, pero no veía más opciones.
+
+Logré instalarlo. A día de hoy aún siguen las mencionadas comprobaciones de disco, clean, blocks... en la pantalla negra; sin embargo, inicia perfectamente. Una vez tenemos Ubuntu, el siguiente paso es seguir el Github del paper para poder poner en marcha el citado paper. Estos cuatro comandos:
+
+conda create -n wonder3d
+conda activate wonder3d
+pip install -r requirements.txt
+pip install git+https://github.com/NVlabs/tiny-cuda-nn/#subdirectory=bindings/torch
+
+Los dos primeros para crear el entorno fueron como la seda. La historia está en los siguientes dos.
+Un consejo: si quieres que esto llegue a funcionar en tu ordenador, no ejecutes el comando "pip install -r requirements" de golpe y porrazo. Esto hará que se instale la versión de CUDA 12.2, totalmente incompatible con la versión 11.7 de Pytorch. 
+
+![4](https://github.com/RoboticsURJC/tfg-ciglesias/assets/60138852/55945ef2-fe0d-4d8d-bac1-308621db21e5)
+
+Lo mejor es instalar los paquetes poco a poco, a mi parecer. En mi caso, tuve que desinstalar todos los drivers de Nvidia y CUDA 12.2 para poder instalar tinny-cuda, el último de los comandos. Posteriormente logré instalar la versión correcta de CUDA 11.7 (dejaré todos los problemas pasados para otro momento). También tuve que instalar la versión correcta del nvida-cuda-toolkit, tarea bastante más sencilla en comparación. 
+Una vez resuelto todo lo anterior,logré ejecutar el script de prueba para la generación de, no de un mesh a partir de una imagen, sino imágenes desde distintas perspectivas y diferentes máscaras de un búho. El proceso llevó 2-3 minutos.
+
+![Screenshot from 2024-02-25 13-45-08](https://github.com/RoboticsURJC/tfg-ciglesias/assets/60138852/fd894f3b-c587-4690-a1cf-782d88620384)
+
+
 
 
 
