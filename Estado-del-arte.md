@@ -82,7 +82,9 @@ Una vez resuelto todo lo anterior,logré ejecutar el script de prueba para la ge
 
 ![Screenshot from 2024-02-25 13-45-08](https://github.com/RoboticsURJC/tfg-ciglesias/assets/60138852/fd894f3b-c587-4690-a1cf-782d88620384)
 
+## Estimación de pose y reconstrucción
 
+En el este [repositorio](https://github.com/ZhongqunZHANG/awesome-6d-object?tab=readme-ov-file) de Github encontramos implementaciones de papers muy interesantes para nuestro proyecto. ¡Actualizaremos en cuanto pongamos en práctica alguna de ellas!
 
 
 
