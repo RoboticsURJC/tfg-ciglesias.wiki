@@ -86,5 +86,20 @@ Una vez resuelto todo lo anterior,logré ejecutar el script de prueba para la ge
 
 En el este [repositorio](https://github.com/ZhongqunZHANG/awesome-6d-object?tab=readme-ov-file) de Github encontramos implementaciones de papers muy interesantes para nuestro proyecto. ¡Actualizaremos en cuanto pongamos en práctica alguna de ellas!
 
+## Rethinking Inductive Biases for Surface Normal Estimation
+Este [artículo](https://raw.githubusercontent.com/baegwangbin/DSINE/main/paper.pdf) me ha gustado mucho. A partir de una imagen RGB es capaz de estimar las normales a las superficies que aparecen en la imagen. Además, con una velocidad impresionante (lo que más tarda es en cargar el modelo preentrenado). Las imágenes con las que lo hemos testado proceden de la webcam de mi portátil. Tras un calibrado rápido para obtener los parámetros intrínsecos de la cámara, estos son los resultados:
 
+![8](https://github.com/RoboticsURJC/tfg-ciglesias/assets/60138852/77411817-c6d8-45b0-9d41-f2727cc83788)
+
+![8](https://github.com/RoboticsURJC/tfg-ciglesias/assets/60138852/50265f75-be25-4ec1-8d03-7fa3488d7625)
+
+![3](https://github.com/RoboticsURJC/tfg-ciglesias/assets/60138852/02dbc870-d408-4722-84d5-949ff7760291)
+
+
+![3](https://github.com/RoboticsURJC/tfg-ciglesias/assets/60138852/66329e63-c3d7-4558-9a80-70a773a0f025)
+
+
+![1](https://github.com/RoboticsURJC/tfg-ciglesias/assets/60138852/706af742-ceb0-4f1c-8aa3-ec7403d5aa35)
+
+![1](https://github.com/RoboticsURJC/tfg-ciglesias/assets/60138852/5b965a41-3ce6-441a-8c79-e87576efddae)
 
