@@ -106,3 +106,15 @@ Este [artículo](https://raw.githubusercontent.com/baegwangbin/DSINE/main/paper.
 
 ![1](https://github.com/RoboticsURJC/tfg-ciglesias/assets/60138852/5b965a41-3ce6-441a-8c79-e87576efddae)
 
+
+## FoundationPose: Unified 6D Pose Estimation and Tracking of Novel Objects
+
+Este proyecto pertenece a NVIDIA LABS. Proponen la estimación de la pose de objetos desconocidos, aunque luego necesitan de alguna cosa para poder hacer el tracking del mismo. No me atrevería a decir desconocidos, pues la demo a la que yo he podido acceder precisa de un mesh del objeto a seguir.
+
+Este es el resultado para el bote de mostaza:
+
+[Vídeo](https://youtu.be/K0IYoTMi6uA)
+
+Para el caso del taladro que también proponen en su github no hubo tanta suerte. La gráfica se quedó sin memoria. La verdad es que está muy interesante, pero algo que consume tantísima gpu no cuadra en mis planes. Probaré a ver si esto podría funcionar con un solo frame y no con un vídeo entero, pues la intención que tengo no es de coger objetos en movimiento. Quizá más adelante...
+
+![Screenshot from 2024-04-23 22-10-10](https://github.com/RoboticsURJC/tfg-ciglesias/assets/60138852/523fb451-e395-41f9-8a97-cc505d4a22bc)
