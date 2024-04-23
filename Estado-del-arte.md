@@ -95,8 +95,11 @@ Este [artículo](https://raw.githubusercontent.com/baegwangbin/DSINE/main/paper.
 
 ![3](https://github.com/RoboticsURJC/tfg-ciglesias/assets/60138852/02dbc870-d408-4722-84d5-949ff7760291)
 
-
 ![3](https://github.com/RoboticsURJC/tfg-ciglesias/assets/60138852/66329e63-c3d7-4558-9a80-70a773a0f025)
+
+
+![5](https://github.com/RoboticsURJC/tfg-ciglesias/assets/60138852/7ea67bed-bced-4428-9c03-1cf1844f9517)
+![5](https://github.com/RoboticsURJC/tfg-ciglesias/assets/60138852/d38ae050-5f6c-4e88-9012-fd8c54a9f299)
 
 
 ![1](https://github.com/RoboticsURJC/tfg-ciglesias/assets/60138852/706af742-ceb0-4f1c-8aa3-ec7403d5aa35)
