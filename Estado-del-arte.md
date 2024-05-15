@@ -108,72 +108,11 @@ Este [artículo](https://raw.githubusercontent.com/baegwangbin/DSINE/main/paper.
 
 
 ## Distancia a píxel en imagen
-Puesto que hemos conseguido reproducir con éxito el anterior paper para la estimación de normales en superficies, un buen punto para continuar sería calcular la distancia a un píxel en la imagen. El siguiente código permite el cálculo de distancia con gran precisión a un píxel seleccionado con el ratón en la imagen.
+Puesto que hemos conseguido reproducir con éxito el anterior paper para la estimación de normales en superficies, un buen punto para continuar sería calcular la distancia a un píxel en la imagen. 
 
-```
-import pyrealsense2 as rs
-import numpy as np
-import math
-import cv2
+Para ello, hemos usado una cámara RGBD. Hemos creado un programa que saca un stream de imágenes RGB y de profundidad alineadas para que los píxeles coincidan. Con el ratón podemos hacer click en un píxel de la imagen para obtener la distancia de éste a la cámara. En el siguiente vídeo podemos ver una demo del programa:
 
-# Inicialización del pipeline de RealSense
-pipeline = rs.pipeline()
-config = rs.config()
-config.enable_stream(rs.stream.depth, 1280, 720, rs.format.z16, 30)  # Configurar el stream de profundidad
-config.enable_stream(rs.stream.color, 1280, 720, rs.format.bgr8, 30)  # Configurar el stream de color
-pipeline.start(config)
-
-# Objeto para alinear los fotogramas de color y profundidad
-align_to = rs.stream.depth
-align = rs.align(align_to)
-
-# Función para manejar eventos de ratón
-def select_pixel(event, x, y, flags, param):
-    if event == cv2.EVENT_LBUTTONDOWN:
-        # Obtener la distancia desde la cámara hasta el objeto en el píxel seleccionado
-        depth = depth_frame.get_distance(x, y)  # Obtener el valor de profundidad del píxel
-        dx ,dy, dz = rs.rs2_deproject_pixel_to_point(color_intrin, [x,y], depth)  # Convertir el píxel a coordenadas 3D
-        distance = math.sqrt(((dx)**2) + ((dy)**2) + ((dz)**2))  # Calcular la distancia 3D
-        print("Coordenadas del píxel seleccionado:", (x, y))
-        print("Valor de profundidad del píxel seleccionado:", depth)
-        print("Distancia desde la cámara hasta el píxel seleccionado:", distance)
-
-try:
-    while True:
-        # Esperar hasta que haya un nuevo conjunto coherente de fotogramas disponibles en un dispositivo
-        frames = pipeline.wait_for_frames()
-        
-        # Alinear el fotograma de color con el fotograma de profundidad
-        aligned_frames = align.process(frames)
-        depth_frame = aligned_frames.get_depth_frame()
-        aligned_color_frame = aligned_frames.get_color_frame()
-
-        if not depth_frame or not aligned_color_frame:
-            continue
-
-        color_intrin = aligned_color_frame.profile.as_video_stream_profile().intrinsics
-        depth_image = np.asanyarray(depth_frame.get_data())
-        color_image = np.asanyarray(aligned_color_frame.get_data())
-
-        # Mostrar la imagen de color y esperar a que se seleccione un píxel con el ratón
-        cv2.imshow("Color Image", color_image)
-        cv2.setMouseCallback("Color Image", select_pixel)
-        cv2.waitKey(1)
-
-except Exception as e:
-    print(e)
-    pass
-
-finally:
-    pipeline.stop()
-
-´´´
-
-
-
-
-
-
+[Video click distancia](https://www.youtube.com/watch?v=9MT7Es4ihQ0&ab_channel=CarlosIglesias)
 
 
 
