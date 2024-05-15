@@ -109,7 +109,8 @@ Este [artículo](https://raw.githubusercontent.com/baegwangbin/DSINE/main/paper.
 
 ## Distancia a píxel en imagen
 Puesto que hemos conseguido reproducir con éxito el anterior paper para la estimación de normales en superficies, un buen punto para continuar sería calcular la distancia a un píxel en la imagen. El siguiente código permite el cálculo de distancia con gran precisión a un píxel seleccionado con el ratón en la imagen.
-`
+
+```
 import pyrealsense2 as rs
 import numpy as np
 import math
@@ -166,7 +167,7 @@ except Exception as e:
 finally:
     pipeline.stop()
 
-` 
+´´´
 
 
 
